@@ -6,4 +6,4 @@ app = FastAPI()
 
 def read_root():
 
-return {"status": "running"}
+ return {"status": "running"}
